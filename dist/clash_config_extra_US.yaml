@@ -15,42 +15,49 @@ geo-update-interval: 48
 log-level: silent
 external-controller: :9090
 proxies:
-- name: 🇺🇸 US_153_1@152
-  server: 47.245.40.193
-  type: ss
-  country: 🇺🇸 US
-  port: 5555
-  password: '123456'
-  cipher: aes-256-gcm
-- name: 🇺🇸 US_154_1@153
-  server: 136.176.200.9
-  type: ss
-  country: 🇺🇸 US
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇺🇸 US_155_1@154
-  server: 47.245.42.226
-  type: ss
-  country: 🇺🇸 US
-  port: 5555
-  password: '123456'
-  cipher: aes-256-gcm
-- name: 🇺🇸 US_156_1@155
+- name: 🇺🇸 US_162_0@161
   server: 137.184.89.151
   type: ss
   country: 🇺🇸 US
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇺🇸 US_157_1@156
+- name: 🇺🇸 US_163_0@162
+  server: 136.176.200.9
+  type: ss
+  country: 🇺🇸 US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇺🇸 US_164_0@163
   server: 47.245.54.15
   type: ss
   country: 🇺🇸 US
   port: 5555
   password: '123456'
   cipher: aes-256-gcm
-- name: 🇺🇸 US_158_1@157
+- name: 🇺🇸 US_165_0@164
+  server: 47.242.116.137
+  type: ss
+  country: 🇺🇸 US
+  port: 10612
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  cipher: aes-256-gcm
+- name: 🇺🇸 US_166_0@165
+  server: 47.245.42.226
+  type: ss
+  country: 🇺🇸 US
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+- name: 🇺🇸 US_167_0@166
+  server: 47.245.40.193
+  type: ss
+  country: 🇺🇸 US
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+- name: 🇺🇸 US_168_0@167
   server: 84.17.41.2
   type: vmess
   country: 🇺🇸 US
@@ -63,7 +70,7 @@ proxies:
   http-opts: {}
   h2-opts: {}
   skip-cert-verify: true
-- name: 🇺🇸 US_159_1@158
+- name: 🇺🇸 US_169_0@168
   server: 158.247.253.243
   type: trojan
   country: 🇺🇸 US
@@ -71,21 +78,35 @@ proxies:
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_160_1@159
+- name: 🇺🇸US_170_0@169
+  server: 173.244.56.6
+  type: ss
+  country: 🇺🇸US
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+- name: 🇺🇸US_171_0@170
+  server: 173.244.56.9
+  type: ss
+  country: 🇺🇸US
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+- name: 🇺🇸US_172_0@171
   server: 198.98.53.130
   type: ss
   country: 🇺🇸US
   port: 443
   password: eDfN7SODQceIOmIAbtJJtK
   cipher: chacha20-ietf-poly1305
-- name: 🇺🇸US_161_1@160
+- name: 🇺🇸US_173_0@172
   server: 15.204.247.206
   type: ss
   country: 🇺🇸US
   port: 4444
   password: pKEW8JPByTVTLtM
   cipher: aes-256-gcm
-- name: 🇺🇸US_162_1@161
+- name: 🇺🇸US_174_0@173
   server: 67.220.85.46
   type: vmess
   country: 🇺🇸US
@@ -98,8 +119,21 @@ proxies:
   http-opts: {}
   h2-opts: {}
   skip-cert-verify: true
-- name: 🇺🇸US_163_1@162
-  server: 67.220.95.3
+- name: 🇺🇸US_175_0@174
+  server: 47.250.135.244
+  type: vmess
+  country: 🇺🇸US
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  alterId: 0
+  cipher: auto
+  network: tcp
+  ws-path: /
+  http-opts: {}
+  h2-opts: {}
+  skip-cert-verify: true
+- name: 🇺🇸US_176_0@175
+  server: 38.110.1.246
   type: vmess
   country: 🇺🇸US
   port: 18000
@@ -111,7 +145,7 @@ proxies:
   http-opts: {}
   h2-opts: {}
   skip-cert-verify: true
-- name: 🇺🇸US_164_1@163
+- name: 🇺🇸US_177_0@176
   server: 204.12.225.226
   type: vmess
   country: 🇺🇸US
@@ -128,8 +162,8 @@ proxies:
   h2-opts: {}
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸US_165_1@164
-  server: 38.110.1.246
+- name: 🇺🇸US_178_0@177
+  server: 67.220.95.3
   type: vmess
   country: 🇺🇸US
   port: 18000
@@ -141,7 +175,23 @@ proxies:
   http-opts: {}
   h2-opts: {}
   skip-cert-verify: true
-- name: 🇺🇸US_166_1@165
+- name: 🇺🇸US_179_0@178
+  server: 167.88.61.52
+  type: trojan
+  country: 🇺🇸US
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_180_0@179
+  server: 47.250.84.25
+  type: trojan
+  country: 🇺🇸US
+  port: 443
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_181_0@180
   server: 173.242.51.189
   type: trojan
   country: 🇺🇸US
@@ -150,31 +200,15 @@ proxies:
   sni: www.cordweave.com
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_167_1@166
-  server: 192.236.151.43
-  type: trojan
-  country: 🇺🇸US
-  port: 443
-  password: OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=
-  skip-cert-verify: true
-  udp: true
-- name: 🇺🇸US_168_1@167
-  server: 66.163.114.114
+- name: 🇺🇸US_182_0@181
+  server: 66.163.114.106
   type: trojan
   country: 🇺🇸US
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_169_1@168
-  server: 66.163.114.166
-  type: trojan
-  country: 🇺🇸US
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  skip-cert-verify: true
-  udp: true
-- name: 🇺🇸US_170_1@169
+- name: 🇺🇸US_183_0@182
   server: 64.176.42.143
   type: trojan
   country: 🇺🇸US
@@ -183,23 +217,15 @@ proxies:
   sni: cchh2.pages.dev
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_171_1@170
-  server: 64.176.36.61
+- name: 🇺🇸US_184_0@183
+  server: resources.findlocaljobnetworkandbuildcommunityconnections.com
   type: trojan
   country: 🇺🇸US
   port: 443
-  password: 8r<[9'l6hAO#8ZQi
+  password: f0eb8c92ce8946aaba856569cff1a16b
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_172_1@171
-  server: 66.163.114.106
-  type: trojan
-  country: 🇺🇸US
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  skip-cert-verify: true
-  udp: true
-- name: 🇺🇸US_173_1@172
+- name: 🇺🇸US_185_0@184
   server: 152.53.228.86
   type: trojan
   country: 🇺🇸US
@@ -208,24 +234,15 @@ proxies:
   sni: kfm-bn0.pages.dev
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_174_1@173
-  server: 144.31.138.127
+- name: 🇺🇸US_186_0@185
+  server: 64.176.36.61
   type: trojan
   country: 🇺🇸US
   port: 443
-  password: '1234567890'
-  sni: kfm-bn0.pages.dev
+  password: 8r<[9'l6hAO#8ZQi
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_175_1@174
-  server: 167.88.61.52
-  type: trojan
-  country: 🇺🇸US
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  skip-cert-verify: true
-  udp: true
-- name: 🇺🇸US_176_1@175
+- name: 🇺🇸US_187_0@186
   server: 152.53.138.238
   type: trojan
   country: 🇺🇸US
@@ -234,53 +251,56 @@ proxies:
   sni: kfm-bn0.pages.dev
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_177_1@176
-  server: 47.250.84.25
+- name: 🇺🇸US_188_0@187
+  server: 66.163.114.114
   type: trojan
   country: 🇺🇸US
   port: 443
-  password: 5931134d1cde66bf83a54acdfebe7ab2
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_178_1@177
-  server: resources.findlocaljobnetworkandbuildcommunityconnections.com
+- name: 🇺🇸US_189_0@188
+  server: 66.163.114.166
   type: trojan
   country: 🇺🇸US
   port: 443
-  password: f0eb8c92ce8946aaba856569cff1a16b
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   skip-cert-verify: true
   udp: true
-- name: 🇺🇸US_96_2@95
-  server: 173.244.56.9
-  type: ss
+- name: 🇺🇸US_190_0@189
+  server: 144.31.138.127
+  type: trojan
   country: 🇺🇸US
   port: 443
-  password: shadowsocks
-  cipher: aes-128-gcm
-- name: 🇺🇸US_97_2@96
-  server: 173.244.56.6
-  type: ss
+  password: '1234567890'
+  sni: kfm-bn0.pages.dev
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_191_0@190
+  server: 192.236.151.43
+  type: trojan
   country: 🇺🇸US
   port: 443
-  password: shadowsocks
-  cipher: aes-128-gcm
-- name: 🇺🇸US_98_2@97
+  password: OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸US_74 ⇽中转_1@73
+  server: manga.bilibilicloud01.com
+  type: ssr
+  country: 🇯🇵JP
+  port: 49434
+  password: Mv4e0QHWPwdbKiCF
+  cipher: chacha20-ietf
+  protocol: auth_aes128_sha1
+  obfs: plain
+- name: 🇺🇸US_93_1@92
   server: 137.184.174.93
   type: ss
   country: 🇺🇸US
   port: 8080
   password: 14fFPrbezE3HDZzsMOr6
   cipher: rc4-md5
-- name: 🇺🇸US_101 ⇽中转_2@100
-  server: ssr2.762988.xyz
-  type: ssr
-  country: 🇺🇸US
-  port: 33336
-  password: dongtaiwang.com
-  cipher: chacha20-ietf
-  protocol: auth_chain_a
-  obfs: tls1.2_ticket_auth
-- name: 🇺🇸US_105 ⇽中转_2@104
+- name: 🇺🇸US_104 ⇽中转_1@103
   server: nm3.boom.party
   type: ssr
   country: 🇺🇸US
@@ -289,25 +309,7 @@ proxies:
   cipher: aes-256-cfb
   protocol: auth_aes128_sha1
   obfs: http_simple
-- name: 🇺🇸US_119_2@118
-  server: 172.67.190.164
-  type: vmess
-  country: 🇺🇸US
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  servername: guanwang.awsno.com
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      HOST: guanwang.awsno.com
-- name: 🇺🇸US_120 ⇽中转_2@119
+- name: 🇺🇸US_121 ⇽中转_1@120
   server: uk01a.anyco.vip
   type: vmess
   country: 🇺🇸US
@@ -325,7 +327,7 @@ proxies:
     path: /ccLS/fsldse_192.m3u8
     headers:
       HOST: www.bing.com
-- name: 🇺🇸US_122_2@121
+- name: 🇺🇸US_124_1@123
   server: 209.38.42.238
   type: vmess
   country: 🇺🇸US
@@ -338,7 +340,25 @@ proxies:
   h2-opts: {}
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸US_124_2@123
+- name: 🇺🇸US_125_1@124
+  server: 172.67.190.164
+  type: vmess
+  country: 🇺🇸US
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  servername: guanwang.awsno.com
+  http-opts: {}
+  h2-opts: {}
+  tls: true
+  skip-cert-verify: true
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      HOST: guanwang.awsno.com
+- name: 🇺🇸US_126_1@125
   server: 168.110.63.247
   type: vmess
   country: 🇺🇸US
@@ -352,18 +372,6 @@ proxies:
   skip-cert-verify: true
   ws-opts:
     path: /vless
-- name: 🇺🇸US_126_2@125
-  server: 172.236.252.162
-  type: vmess
-  country: 🇺🇸US
-  port: 443
-  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
